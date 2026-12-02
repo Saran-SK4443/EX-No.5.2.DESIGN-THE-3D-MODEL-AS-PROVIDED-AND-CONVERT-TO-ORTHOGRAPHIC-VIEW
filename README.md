@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:01/12/26
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -11,32 +11,28 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1. Open Autodesk Fusion 360, create a new design and set the units to millimetres (mm).
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+2. Create a square tabletop sketch with an overall length and width of 30 mm × 30 mm.
 
-### STEP-2:
-Select sketch option and choose create sketch
+3. Extrude the tabletop to form the required top surface with a thickness of 4 mm.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+4. Apply a corner fillet of R1 mm to the tabletop edges for a smooth finish.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+5. Create the first table leg using a rectangular profile with dimensions of 2 mm × 2 mm.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+6. Extrude the leg vertically to a height of 30 mm, maintaining the required position below the tabletop.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
+7. Create the remaining three legs at the four corners of the tabletop using the same dimensions.
 
-## OUTPUT
+8. Maintain the inner spacing of 26 mm between the legs and ensure proper alignment.
 
+9. Join the four legs with the tabletop and check the overall height of 34 mm.
+
+10. Apply the required fillets, complete the model and save the design. Generate the front, top, side and isometric views using the Drawing workspace.
+
+<img width="992" height="732" alt="5 2 sktech" src="https://github.com/user-attachments/assets/54bef30e-fe32-4f1e-8db3-d29dbd1a693e" />
+<img width="1016" height="717" alt="5 2 a3" src="https://github.com/user-attachments/assets/bdafd826-7f28-4d33-a177-560991645747" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
